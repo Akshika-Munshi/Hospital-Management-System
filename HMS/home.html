@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+  <title>hospital managment</title>
+  <meta name="author" content="your name" />
+  <meta name="description" content="" />
+  <link rel="stylesheet" href="style.css" type="text/css" />
+  <style>
+    body {
+      background-color: aquamarine;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .container {
+      border-radius: 50%;
+    }
+
+    .responsive-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 70px;
+    }
+
+    .container {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      width: 100%;
+      text-align: center;
+      border-radius: 0 0 50% 50%;
+    }
+
+    @media screen and (max-width: 768px) {
+      .container {
+        width: 150px;
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <img id="logo">
+  <center>
+    <img src="https://hospitalmanagementsystem.org/images/hospital-management-system-logo-dark.png" border="0">
+  </center>
+
+  <div class="responsive-wrapper">
+    <div class="container">
+      <a href="userlogin.html">
+        <img id="user">
+        <div class="overlay">
+          <div class="text"><br>USER LOGIN</div>
+        </div>
+      </a>
+    </div>
+<!-- 
+    <div class="container">
+      <a href="receplogin.html">
+        <img id="reception">
+        <div class="overlay">
+          <div class="text"><br>RECEPTIONIST</div>
+        </div>
+      </a>
+    </div> -->
+
+    <div class="container">
+      <a href="adminlogin.html">
+        <img id="admin">
+        <div class="overlay">
+          <div class="text"><br>ADMIN</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="container">
+      <a href="pharmacy.html">
+        <img id="med">
+        <div class="overlay">
+          <div class="text"><br>PHARMACY</div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+</body>
+
+</html>
